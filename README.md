@@ -1,81 +1,99 @@
-I want you to act as a professional GitHub profile designer and personal branding expert.
+<h1 align="center">Hi 👋, I'm Nishith S K P</h1>
+<h3 align="center">AI & Data Science Student | Java Developer | Machine Learning Enthusiast</h3>
 
-Analyze my background and create a world-class PREMIUM GitHub profile README that looks better than normal student profiles and attracts recruiters, HR managers, internship reviewers, and software companies.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Building+Real-World+AI+Projects;Learning+Java+DSA+%26+Machine+Learning;Future+Software+Engineer;Open+to+Internships+%26+Opportunities" />
+</p>
 
-My details:
+---
 
-Name: Nishith S K P
-Role: B.Tech Artificial Intelligence and Data Science Student
-College: Panimalar Engineering College
-Graduation Year: 2027
+## 🚀 About Me
 
-My Skills:
+I am a B.Tech Artificial Intelligence and Data Science student at Panimalar Engineering College, graduating in 2027.  
+I am passionate about Java development, Machine Learning, AI, and building projects that solve real-world problems.
 
-* Java
-* Python
-* SQL
-* HTML
-* CSS
-* JavaScript
-* Machine Learning
-* Artificial Intelligence
-* Data Structures and Algorithms
-* Git and GitHub
+- 🔭 Currently working on **AI & ML projects**
+- 🌱 Learning **Java DSA, SQL, Machine Learning**
+- 💼 Goal: **Software Engineer**
+- 📍 Chennai, Tamil Nadu, India
+- ⚡ Quote: **To prove yourself, improve yourself**
 
-My Projects:
+---
 
-1. SmartHire AI Resume Screening System
+## 🌐 Connect With Me
 
-   * Python, Machine Learning, NLP
-   * Resume parsing, candidate ranking, job recommendation, career guidance
+<p>
+  <a href="https://www.linkedin.com/in/nishith-s-k-p-789a1232a">
+    <img src="https://img.shields.io/badge/LinkedIn-Nishith%20S%20K%20P-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:yourmail@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
-2. Travel Booking Web Application
+---
 
-   * HTML, CSS, JavaScript
-   * Responsive booking system, vehicle rental
+## 🛠️ Tech Stack
 
-3. Heart Disease Prediction System
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,javascript,git,github,vscode,tensorflow,flask" />
+</p>
 
-   * Machine Learning classification model
+---
 
-4. Student Performance Predictor
+## 📌 Featured Projects
 
-   * Predict student academic performance using machine learning
+### 🤖 SmartHire AI — Resume Screening System
+AI-based resume screening system using Python, Machine Learning and NLP.  
+Features include resume parsing, keyword extraction, candidate ranking, job recommendation and career guidance.
 
-My Certifications:
+### 🌍 Travel Booking Web Application
+Responsive travel booking and vehicle rental website built using HTML, CSS and JavaScript.
 
-* Oracle SQL Certification
-* AI and ML Internship
-* IEEE Membership
+### ❤️ Heart Disease Prediction System
+Machine Learning classification project that predicts heart disease risk using health parameters.
 
-My Career Goal:
-I want to become a Software Engineer and get placed in top companies.
+### 🎓 Student Performance Predictor
+ML-based system to predict student academic performance using attendance, assignments and internal marks.
 
-Now create a PREMIUM GitHub README.md file with:
+---
 
-1. Attractive animated introduction
-2. Professional About Me section
-3. Typing animation banner
-4. Social badges (LinkedIn, Gmail, Portfolio)
-5. Premium Tech Stack icons
-6. Featured Projects section with professional descriptions
-7. GitHub Stats cards
-8. GitHub Streak stats
-9. Contribution graph
-10. Tools and Technologies section
-11. Achievements section
-12. Visitor counter badge
-13. Clean modern design
-14. Dark theme friendly design
-15. Recruiter/HR attractive layout
-16. Premium developer branding
-17. Make it look like top developer profiles on GitHub
+## 🏆 Achievements
 
-Important:
+- Oracle SQL Certification
+- AI & ML Internship
+- IEEE Member
+- Hackathon Participant
+- International Conference Presentation
 
-* Use advanced GitHub markdown
-* Add cool badges from shields.io
-* Add icons from skillicons.dev
-* Add GitHub stats cards
-* Make it look premium, modern, professional, and visually impressive
-* I want people to immediately think I am a serious developer when they visit my GitHub.
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nishithskp-maker&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishithskp-maker&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nishithskp-maker&theme=tokyonight" />
+</p>
+
+---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nishithskp-maker&label=Profile%20Views&color=blue&style=flat" />
+</p>
+
+---
+
+<h3 align="center">Thanks for visiting my profile 🚀</h3>
